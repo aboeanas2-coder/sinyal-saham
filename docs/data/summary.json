@@ -1,47 +1,78 @@
 {
- "updated": "30-11-2026 11:27",
- "data_date": "2026-11-30",
+ "updated": "01-12-2026 05:50",
+ "data_date": "2026-11-27",
  "ihsg": {
-  "close": 5392,
-  "chg": 1.0
+  "close": 5338,
+  "chg": 1.84
  },
  "modal": 3000000,
  "cash": 2952003,
  "buys": [],
- "sells": [],
+ "sells": [
+  {
+   "code": "BELI",
+   "action": "CUT LOSS",
+   "reason": "tren patah: tutup di bawah MA50 (253)",
+   "price": 191.0,
+   "lots": 1,
+   "pct": -4.5
+  }
+ ],
  "top10": [
   {
    "code": "BTPS",
-   "price": 1120.0,
-   "chg": -1.32,
-   "score": 76,
-   "ret3m": 13.1,
-   "rsi": 64,
+   "price": 1100.0,
+   "chg": -3.08,
+   "score": 75,
+   "ret3m": 11.1,
+   "rsi": 60,
    "trend": "naik",
-   "ma20": 1050.5,
-   "ma50": 998.4
-  },
-  {
-   "code": "INDF",
-   "price": 7375.0,
-   "chg": 2.43,
-   "score": 72,
-   "ret3m": 2.8,
-   "rsi": 64,
-   "trend": "datar",
-   "ma20": 7001.2,
-   "ma50": 6844.0
+   "ma20": 1049.5,
+   "ma50": 998.0
   },
   {
    "code": "INTP",
-   "price": 6350.0,
-   "chg": 0.79,
-   "score": 70,
-   "ret3m": 16.0,
-   "rsi": 68,
+   "price": 6400.0,
+   "chg": 1.59,
+   "score": 75,
+   "ret3m": 16.9,
+   "rsi": 69,
    "trend": "naik",
-   "ma20": 5968.8,
-   "ma50": 5540.1
+   "ma20": 5971.2,
+   "ma50": 5541.1
+  },
+  {
+   "code": "PWON",
+   "price": 338.0,
+   "chg": 8.33,
+   "score": 74,
+   "ret3m": 24.3,
+   "rsi": 79,
+   "trend": "naik",
+   "ma20": 279.8,
+   "ma50": 275.0
+  },
+  {
+   "code": "INDF",
+   "price": 7200.0,
+   "chg": 0.0,
+   "score": 73,
+   "ret3m": 0.3,
+   "rsi": 59,
+   "trend": "datar",
+   "ma20": 6992.5,
+   "ma50": 6840.5
+  },
+  {
+   "code": "BUKA",
+   "price": 117.0,
+   "chg": -0.85,
+   "score": 70,
+   "ret3m": 4.5,
+   "rsi": 61,
+   "trend": "naik",
+   "ma20": 109.9,
+   "ma50": 105.7
   },
   {
    "code": "ACES",
@@ -55,149 +86,127 @@
    "ma50": 338.1
   },
   {
-   "code": "BUKA",
-   "price": 116.0,
-   "chg": -1.69,
-   "score": 69,
-   "ret3m": 3.6,
-   "rsi": 59,
+   "code": "ASII",
+   "price": 5750.0,
+   "chg": 0.0,
+   "score": 66,
+   "ret3m": 18.8,
+   "rsi": 67,
    "trend": "naik",
-   "ma20": 109.8,
-   "ma50": 105.6
+   "ma20": 5369.0,
+   "ma50": 4950.4
   },
   {
    "code": "PGAS",
-   "price": 1550.0,
-   "chg": 0.65,
+   "price": 1530.0,
+   "chg": -0.65,
    "score": 66,
-   "ret3m": 1.0,
-   "rsi": 61,
+   "ret3m": -0.3,
+   "rsi": 58,
    "trend": "naik",
-   "ma20": 1502.5,
-   "ma50": 1421.3
-  },
-  {
-   "code": "ASII",
-   "price": 5725.0,
-   "chg": -0.43,
-   "score": 65,
-   "ret3m": 18.3,
-   "rsi": 66,
-   "trend": "naik",
-   "ma20": 5367.8,
-   "ma50": 4949.9
-  },
-  {
-   "code": "PWON",
-   "price": 316.0,
-   "chg": 1.28,
-   "score": 63,
-   "ret3m": 16.2,
-   "rsi": 73,
-   "trend": "naik",
-   "ma20": 278.7,
-   "ma50": 274.5
-  },
-  {
-   "code": "ICBP",
-   "price": 7200.0,
-   "chg": 1.41,
-   "score": 62,
-   "ret3m": -2.4,
-   "rsi": 67,
-   "trend": "naik",
-   "ma20": 6687.5,
-   "ma50": 6534.0
+   "ma20": 1501.5,
+   "ma50": 1420.9
   },
   {
    "code": "KLBF",
    "price": 820.0,
    "chg": 0.0,
-   "score": 60,
+   "score": 63,
    "ret3m": 8.6,
    "rsi": 66,
    "trend": "naik",
    "ma20": 772.8,
    "ma50": 749.6
+  },
+  {
+   "code": "SMRA",
+   "price": 286.0,
+   "chg": -0.69,
+   "score": 59,
+   "ret3m": -11.2,
+   "rsi": 61,
+   "trend": "datar",
+   "ma20": 269.9,
+   "ma50": 256.6
   }
  ],
  "watch": [
   {
    "code": "JSMR",
-   "price": 2610.0,
-   "chg": 0.77,
-   "score": 23,
-   "ret3m": -12.1,
-   "rsi": 48,
+   "price": 2500.0,
+   "chg": -3.47,
+   "score": 28,
+   "ret3m": -15.8,
+   "rsi": 41,
    "trend": "datar",
-   "ma20": 2673.0,
-   "ma50": 2628.2
+   "ma20": 2667.5,
+   "ma50": 2626.0
   },
   {
    "code": "GOTO",
-   "price": 27.0,
-   "chg": 3.85,
-   "score": 39,
-   "ret3m": -46.0,
-   "rsi": 51,
+   "price": 26.0,
+   "chg": 0.0,
+   "score": 19,
+   "ret3m": -48.0,
+   "rsi": 43,
    "trend": "datar",
-   "ma20": 25.8,
+   "ma20": 25.7,
    "ma50": 28.8
   },
   {
    "code": "BUKA",
-   "price": 116.0,
-   "chg": -1.69,
-   "score": 69,
-   "ret3m": 3.6,
-   "rsi": 59,
+   "price": 117.0,
+   "chg": -0.85,
+   "score": 70,
+   "ret3m": 4.5,
+   "rsi": 61,
    "trend": "naik",
-   "ma20": 109.8,
-   "ma50": 105.6
+   "ma20": 109.9,
+   "ma50": 105.7
   },
   {
    "code": "BELI",
-   "price": 193.0,
-   "chg": 0.0,
+   "price": 191.0,
+   "chg": -1.04,
    "score": 2,
-   "ret3m": -52.5,
+   "ret3m": -53.0,
    "rsi": 32,
    "trend": "turun",
-   "ma20": 219.9,
-   "ma50": 252.6
+   "ma20": 219.8,
+   "ma50": 252.5
   },
   {
    "code": "EMTK",
-   "price": 270.0,
-   "chg": 0.75,
-   "score": 5,
-   "ret3m": -48.1,
-   "rsi": 36,
+   "price": 268.0,
+   "chg": 0.0,
+   "score": 12,
+   "ret3m": -48.5,
+   "rsi": 35,
    "trend": "turun",
-   "ma20": 284.5,
+   "ma20": 284.4,
    "ma50": 336.2
   },
   {
    "code": "DCII",
-   "price": 138825.0,
-   "chg": -3.53,
-   "score": 2,
-   "ret3m": -31.8,
-   "rsi": 21,
+   "price": 135000.0,
+   "chg": -6.18,
+   "score": 6,
+   "ret3m": -33.7,
+   "rsi": 19,
    "trend": "turun",
-   "ma20": 149161.2,
-   "ma50": 175386.0
+   "ma20": 148970.0,
+   "ma50": 175309.5
   },
   {
    "code": "MTDL",
-   "price": 438.0,
-   "chg": 0.46,
-   "score": 35,
-   "ret3m": -14.1,
-   "rsi": 52,
+   "price": 432.0,
+   "chg": -0.92,
+   "score": 25,
+   "ret3m": -15.3,
+   "rsi": 47,
    "trend": "datar",
-   "ma20": 419.2,
-   "ma50": 458.3
+   "ma20": 418.9,
+   "ma50": 458.1
   },
   {
    "code": "MLPT",
@@ -212,11 +221,11 @@
   },
   {
    "code": "DMMX",
-   "price": 120.0,
-   "chg": 2.56,
+   "price": 118.0,
+   "chg": 0.85,
    "score": 8,
-   "ret3m": -36.8,
-   "rsi": 38,
+   "ret3m": -37.9,
+   "rsi": 35,
    "trend": "turun",
    "ma20": 123.0,
    "ma50": 144.5
@@ -234,39 +243,39 @@
   },
   {
    "code": "ARTO",
-   "price": 555.0,
-   "chg": 0.91,
+   "price": 560.0,
+   "chg": 1.82,
    "score": 28,
-   "ret3m": -46.1,
-   "rsi": 48,
+   "ret3m": -45.6,
+   "rsi": 49,
    "trend": "datar",
-   "ma20": 524.7,
-   "ma50": 636.7
+   "ma20": 525.0,
+   "ma50": 636.8
   },
   {
    "code": "BBHI",
-   "price": 615.0,
-   "chg": -0.81,
+   "price": 610.0,
+   "chg": -1.61,
    "score": 40,
-   "ret3m": -31.7,
-   "rsi": 48,
+   "ret3m": -32.2,
+   "rsi": 46,
    "trend": "datar",
-   "ma20": 598.8,
-   "ma50": 671.0
+   "ma20": 598.5,
+   "ma50": 670.9
   },
   {
    "code": "WIFI",
-   "price": 845.0,
-   "chg": 4.32,
-   "score": 13,
-   "ret3m": -59.8,
-   "rsi": 44,
+   "price": 890.0,
+   "chg": 9.88,
+   "score": 25,
+   "ret3m": -57.6,
+   "rsi": 47,
    "trend": "datar",
-   "ma20": 819.8,
-   "ma50": 1131.0
+   "ma20": 822.0,
+   "ma50": 1131.9
   }
  ],
- "ai": "Laporan Pasar 30 November 2026:\n\nIHSG menguat 1,0% ke 5392, namun masih di bawah MA50. \n\nHari ini tidak ada sinyal beli baru yang dihasilkan sistem.\n\nUntuk posisi terbuka, saham kode BELI tercatat minus 3,5% di harga 193 dan berstatus <b>CUT LOSS</b> karena menyentuh batas risiko. Belum ada sinyal jual lain yang aktif.\n\nTetap disiplin karena pasar masih berisiko di bawah tren utama.",
+ "ai": "Laporan Pasar BEI - <b>27 November 2026</b>\n\nIHSG menguat <b>+1.84%</b> ke level <b>5338</b>, namun secara tren masih di bawah MA50 sehingga belum sepenuhnya aman.\n\nHari ini <b>tidak ada sinyal beli</b> baru karena kami memilih &lt;i&gt;wait and see&lt;/i&gt;. \n\nUntuk portofolio terbuka, posisi <b>BELI</b> resmi terkena <b>CUT LOSS</b> di harga <b>191.0</b> (rugi <b>-4.5%</b>) karena tren patah dan ditutup di bawah MA50. Disiplin cut loss ini penting untuk mengamankan sisa modal dari risiko penurunan lanjutan.\n\nIngat, selalu batasi risiko dan jangan paksakan masuk pasar saat tren mayor masih lemah.",
  "charts": [
   "ACES",
   "ARTO",
@@ -279,7 +288,6 @@
   "DMMX",
   "EMTK",
   "GOTO",
-  "ICBP",
   "INDF",
   "INTP",
   "JSMR",
@@ -288,6 +296,7 @@
   "MTDL",
   "PGAS",
   "PWON",
+  "SMRA",
   "WIFI",
   "WIRG"
  ],
@@ -300,9 +309,9 @@
    "stop": 186,
    "high": 200.0,
    "target": 230,
-   "last": 193.0,
+   "last": 191.0,
    "days": 4,
-   "pct": -3.5,
+   "pct": -4.5,
    "status": "CUT LOSS"
   }
  ],
