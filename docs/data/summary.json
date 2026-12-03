@@ -1,14 +1,23 @@
 {
- "updated": "03-12-2026 18:58",
- "data_date": "2026-12-03",
+ "updated": "04-12-2026 05:17",
+ "data_date": "2026-12-02",
  "ihsg": {
-  "close": 5413,
-  "chg": -0.39
+  "close": 5435,
+  "chg": -0.76
  },
  "modal": 3000000,
  "cash": 2952003,
  "buys": [],
- "sells": [],
+ "sells": [
+  {
+   "code": "BELI",
+   "action": "CUT LOSS",
+   "reason": "tren patah: tutup di bawah MA50 (247)",
+   "price": 189.0,
+   "lots": 1,
+   "pct": -5.5
+  }
+ ],
  "top10": [
   {
    "code": "INDF",
@@ -266,7 +275,7 @@
    "ma50": 1077.9
   }
  ],
- "ai": "Laporan Market BEI - <b>2026-12-03</b>\n\n<b>IHSG</b> ditutup melemah <b>-0.39%</b> di level <b>5413</b> dan masih berada di bawah MA50, menunjukkan tren yang masih lemah.\n\nHari ini tidak ada <b>sinyal beli</b> maupun <b>sinyal jual</b> baru yang terbentuk dari sistem penyaringan. \n\nUntuk <b>posisi terbuka</b>, terdapat satu saham berkode <b>BELI</b> yang terkena status <b>CUT LOSS</b> di harga <b>189.0</b> karena turun <b>-5.5%</b> melewati batas stop loss di <b>186</b>. \n\nSelalu batasi risiko dan disiplin pada rencana trading Anda.",
+ "ai": "<b>Laporan Pasar BEI - 02/12/2026</b>\n\nIHSG merosot <b>-0.76%</b> ke <b>5435</b> dan berada di bawah MA50. \n\nHari ini tidak ada <b>sinyal beli</b> karena kondisi pasar kurang mendukung. \n\nUntuk posisi terbuka, saham <b>BELI</b> terkena sinyal <b>CUT LOSS</b> di harga <b>189.0</b> (rugi <b>-5.5%</b>) karena tren patah dan tutup di bawah MA50. \n\nTetap disiplin batasi risiko dan amankan modal di tengah tekanan jual yang masih dominan.",
  "charts": [
   "AALI",
   "ACES",
