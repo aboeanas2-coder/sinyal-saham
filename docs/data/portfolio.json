@@ -9,9 +9,9 @@
    "stop": 186,
    "high": 200.0,
    "target": 230,
-   "last": 183.0,
-   "days": 9,
-   "pct": -8.5,
+   "last": 176.0,
+   "days": 10,
+   "pct": -12.0,
    "status": "CUT LOSS"
   }
  ],
@@ -35,5 +35,5 @@
  "alerts": {
   "BELI": "2026-12-08"
  },
- "last_data_date": "2026-12-04"
+ "last_data_date": "2026-12-08"
 }
