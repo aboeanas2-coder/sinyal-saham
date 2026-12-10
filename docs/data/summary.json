@@ -1,25 +1,34 @@
 {
- "updated": "09-12-2026 14:50",
- "data_date": "2026-12-09",
+ "updated": "10-12-2026 07:18",
+ "data_date": "2026-12-08",
  "ihsg": {
-  "close": 5269,
-  "chg": -1.57
+  "close": 5353,
+  "chg": -0.1
  },
  "modal": 3000000,
  "cash": 2952003,
  "buys": [],
- "sells": [],
+ "sells": [
+  {
+   "code": "BELI",
+   "action": "CUT LOSS",
+   "reason": "harga 170 menyentuh stop 186",
+   "price": 170.0,
+   "lots": 1,
+   "pct": -15.0
+  }
+ ],
  "top10": [
   {
    "code": "INDF",
-   "price": 7425.0,
-   "chg": -0.34,
+   "price": 7450.0,
+   "chg": 0.0,
    "score": 74,
-   "ret3m": 1.7,
-   "rsi": 63,
+   "ret3m": 2.1,
+   "rsi": 64,
    "trend": "naik",
-   "ma20": 7207.5,
-   "ma50": 6921.0
+   "ma20": 7208.8,
+   "ma50": 6921.5
   },
   {
    "code": "INTP",
@@ -45,25 +54,36 @@
   },
   {
    "code": "ICBP",
-   "price": 7175.0,
-   "chg": -1.37,
+   "price": 7200.0,
+   "chg": -1.03,
    "score": 70,
-   "ret3m": 0.7,
-   "rsi": 63,
+   "ret3m": 1.1,
+   "rsi": 64,
    "trend": "naik",
-   "ma20": 7061.2,
-   "ma50": 6600.5
+   "ma20": 7062.5,
+   "ma50": 6601.0
+  },
+  {
+   "code": "BTPS",
+   "price": 1105.0,
+   "chg": -0.9,
+   "score": 69,
+   "ret3m": 6.8,
+   "rsi": 57,
+   "trend": "naik",
+   "ma20": 1089.8,
+   "ma50": 1021.8
   },
   {
    "code": "HMSP",
-   "price": 695.0,
-   "chg": 1.46,
-   "score": 65,
-   "ret3m": -4.8,
-   "rsi": 65,
+   "price": 700.0,
+   "chg": 2.19,
+   "score": 68,
+   "ret3m": -4.1,
+   "rsi": 66,
    "trend": "naik",
-   "ma20": 648.2,
-   "ma50": 641.9
+   "ma20": 648.5,
+   "ma50": 642.0
   },
   {
    "code": "PGAS",
@@ -78,25 +98,25 @@
   },
   {
    "code": "BDMN",
-   "price": 4780.0,
-   "chg": -0.42,
+   "price": 4800.0,
+   "chg": 0.0,
    "score": 63,
-   "ret3m": 7.2,
-   "rsi": 51,
+   "ret3m": 7.6,
+   "rsi": 52,
    "trend": "datar",
-   "ma20": 4747.5,
-   "ma50": 4773.7
+   "ma20": 4748.5,
+   "ma50": 4774.1
   },
   {
    "code": "GGRM",
-   "price": 17775.0,
-   "chg": -1.25,
+   "price": 17750.0,
+   "chg": -1.39,
    "score": 61,
-   "ret3m": -8.3,
+   "ret3m": -8.4,
    "rsi": 63,
    "trend": "datar",
-   "ma20": 16576.2,
-   "ma50": 16449.5
+   "ma20": 16575.0,
+   "ma50": 16449.0
   },
   {
    "code": "BNGA",
@@ -108,17 +128,6 @@
    "trend": "datar",
    "ma20": 1600.5,
    "ma50": 1595.0
-  },
-  {
-   "code": "ASII",
-   "price": 5550.0,
-   "chg": -2.2,
-   "score": 55,
-   "ret3m": 13.0,
-   "rsi": 54,
-   "trend": "datar",
-   "ma20": 5593.8,
-   "ma50": 5087.7
   }
  ],
  "watch": [
@@ -135,36 +144,36 @@
   },
   {
    "code": "GOTO",
-   "price": 25.0,
-   "chg": -3.85,
-   "score": 18,
-   "ret3m": -50.0,
-   "rsi": 37,
+   "price": 26.0,
+   "chg": 0.0,
+   "score": 20,
+   "ret3m": -48.0,
+   "rsi": 44,
    "trend": "datar",
    "ma20": 26.4,
    "ma50": 26.2
   },
   {
    "code": "BUKA",
-   "price": 105.0,
-   "chg": -1.87,
-   "score": 32,
-   "ret3m": -1.9,
-   "rsi": 41,
+   "price": 106.0,
+   "chg": -0.93,
+   "score": 33,
+   "ret3m": -0.9,
+   "rsi": 42,
    "trend": "datar",
-   "ma20": 113.5,
-   "ma50": 106.3
+   "ma20": 113.6,
+   "ma50": 106.4
   },
   {
    "code": "BELI",
-   "price": 172.0,
-   "chg": 0.0,
+   "price": 170.0,
+   "chg": -1.16,
    "score": 2,
-   "ret3m": -41.9,
-   "rsi": 25,
+   "ret3m": -42.6,
+   "rsi": 24,
    "trend": "turun",
-   "ma20": 200.4,
-   "ma50": 239.9
+   "ma20": 200.3,
+   "ma50": 239.8
   },
   {
    "code": "EMTK",
@@ -190,25 +199,25 @@
   },
   {
    "code": "MTDL",
-   "price": 416.0,
-   "chg": -0.48,
+   "price": 418.0,
+   "chg": 0.0,
    "score": 8,
-   "ret3m": -17.6,
-   "rsi": 34,
+   "ret3m": -17.2,
+   "rsi": 35,
    "trend": "turun",
-   "ma20": 425.9,
-   "ma50": 447.9
+   "ma20": 426.0,
+   "ma50": 448.0
   },
   {
    "code": "MLPT",
-   "price": 308.0,
-   "chg": -3.14,
+   "price": 310.0,
+   "chg": -2.52,
    "score": 2,
-   "ret3m": -74.0,
-   "rsi": 24,
+   "ret3m": -73.8,
+   "rsi": 25,
    "trend": "turun",
-   "ma20": 340.7,
-   "ma50": 535.9
+   "ma20": 340.8,
+   "ma50": 536.0
   },
   {
    "code": "DMMX",
@@ -234,14 +243,14 @@
   },
   {
    "code": "ARTO",
-   "price": 525.0,
-   "chg": -2.78,
-   "score": 8,
-   "ret3m": -48.3,
-   "rsi": 42,
+   "price": 520.0,
+   "chg": -3.7,
+   "score": 7,
+   "ret3m": -48.8,
+   "rsi": 41,
    "trend": "turun",
-   "ma20": 542.8,
-   "ma50": 596.1
+   "ma20": 542.5,
+   "ma50": 596.0
   },
   {
    "code": "BBHI",
@@ -256,24 +265,24 @@
   },
   {
    "code": "WIFI",
-   "price": 810.0,
-   "chg": -5.81,
+   "price": 805.0,
+   "chg": -6.4,
    "score": 6,
-   "ret3m": -59.4,
+   "ret3m": -59.6,
    "rsi": 41,
    "trend": "turun",
-   "ma20": 844.2,
-   "ma50": 1010.3
+   "ma20": 844.0,
+   "ma50": 1010.2
   }
  ],
- "ai": "<b>Update Penutupan Pasar (09/12/2026)</b>\n\n<b>IHSG</b> melemah signifikan sebesar -1.57% ke level 5269 dan masih bertengger di bawah garis MA50. \n\n<b>Sinyal Beli:</b>\nHari ini <b>nihil sinyal beli</b>. Kondisi teknikal pasar belum mendukung, sehingga sistem memilih menahan diri dari posisi baru demi menghindari risiko penurunan lanjutan.\n\n<b>Posisi Portofolio &amp; Sinyal Jual:</b>\nSaham <b>BELI</b> terkena status <b>CUT LOSS</b> di harga 172 (-14.0%) karena sudah menembus batas stop 186. Disiplin cut loss penting agar modal tidak tergerus lebih dalam. Hari ini tidak ada sinyal jual baru lainnya.\n\n<b>Peringatan:</b>\nPasar sedang sangat rawan karena IHSG berada di bawah MA50, hindari berspekulasi dan amankan porsi kas terlebih dahulu.",
+ "ai": "Update penutupan pasar 08/12/2026:\n\n<b>IHSG</b> ditutup melemah tipis -0.1% ke level 5353 dan posisinya masih berada di bawah MA50, menandakan tren pergerakan pasar secara umum masih loyo.\n\n<b>Sinyal Beli:</b>\nHari ini nihil sinyal beli. Sistem belum menemukan saham dengan momentum yang aman, jadi lebih bijak untuk wait and see.\n\n<b>Posisi &amp; Sinyal Jual:</b>\nPosisi pada <b>BELI</b> resmi terkena <b>CUT LOSS</b> di harga 170 (-15.0%) setelah menyentuh level stop 186. Disiplin buang rugi harus dijalankan tanpa kompromi agar modal tidak tergerus lebih dalam. Kini posisi sudah kembali bersih.\n\nMengingat kondisi IHSG yang masih rentan di bawah MA50, sebaiknya pegang porsi cash lebih banyak dan jangan memaksakan trading sampai arah pasar kembali kondusif.",
  "charts": [
   "ARTO",
-  "ASII",
   "BBHI",
   "BDMN",
   "BELI",
   "BNGA",
+  "BTPS",
   "BUKA",
   "DCII",
   "DMMX",
@@ -301,9 +310,9 @@
    "stop": 186,
    "high": 200.0,
    "target": 230,
-   "last": 172.0,
+   "last": 170.0,
    "days": 11,
-   "pct": -14.0,
+   "pct": -15.0,
    "status": "CUT LOSS"
   }
  ],
