@@ -1,9 +1,9 @@
 {
- "updated": "16-12-2026 11:34",
- "data_date": "2026-12-16",
+ "updated": "17-12-2026 02:36",
+ "data_date": "2026-12-15",
  "ihsg": {
-  "close": 5093,
-  "chg": -1.49
+  "close": 5121,
+  "chg": -0.97
  },
  "modal": 3000000,
  "cash": 2952003,
@@ -12,179 +12,179 @@
   {
    "code": "BELI",
    "action": "CUT LOSS",
-   "reason": "harga 169 menyentuh stop 186",
-   "price": 169.0,
+   "reason": "harga 164 menyentuh stop 186",
+   "price": 164.0,
    "lots": 1,
-   "pct": -15.5
+   "pct": -18.0
   }
  ],
  "top10": [
   {
-   "code": "ACES",
-   "price": 368.0,
-   "chg": -1.08,
-   "score": 75,
-   "ret3m": 5.1,
-   "rsi": 62,
+   "code": "INDF",
+   "price": 7350.0,
+   "chg": -2.65,
+   "score": 72,
+   "ret3m": 2.4,
+   "rsi": 55,
    "trend": "naik",
-   "ma20": 357.8,
-   "ma50": 344.4
+   "ma20": 7296.2,
+   "ma50": 6977.0
   },
   {
-   "code": "AALI",
-   "price": 9475.0,
-   "chg": 1.07,
-   "score": 71,
-   "ret3m": 10.2,
-   "rsi": 52,
+   "code": "INTP",
+   "price": 6275.0,
+   "chg": -1.57,
+   "score": 72,
+   "ret3m": 18.4,
+   "rsi": 58,
    "trend": "naik",
-   "ma20": 9473.8,
-   "ma50": 9291.5
+   "ma20": 6225.0,
+   "ma50": 5811.7
   },
   {
    "code": "HMSP",
    "price": 690.0,
-   "chg": 0.0,
-   "score": 66,
+   "chg": -2.13,
+   "score": 70,
    "ret3m": 6.2,
    "rsi": 59,
    "trend": "naik",
-   "ma20": 660.5,
-   "ma50": 650.0
+   "ma20": 658.0,
+   "ma50": 648.7
+  },
+  {
+   "code": "ACES",
+   "price": 372.0,
+   "chg": 0.0,
+   "score": 68,
+   "ret3m": 5.7,
+   "rsi": 66,
+   "trend": "naik",
+   "ma20": 356.8,
+   "ma50": 343.5
   },
   {
    "code": "JSMR",
-   "price": 2840.0,
-   "chg": -0.35,
-   "score": 62,
-   "ret3m": -1.4,
-   "rsi": 64,
+   "price": 2850.0,
+   "chg": 0.0,
+   "score": 63,
+   "ret3m": 0.0,
+   "rsi": 65,
    "trend": "naik",
-   "ma20": 2647.5,
-   "ma50": 2636.6
+   "ma20": 2637.5,
+   "ma50": 2632.2
   },
   {
-   "code": "INDF",
-   "price": 7250.0,
-   "chg": -1.36,
+   "code": "PGAS",
+   "price": 1570.0,
+   "chg": -0.63,
+   "score": 62,
+   "ret3m": 5.0,
+   "rsi": 55,
+   "trend": "naik",
+   "ma20": 1568.5,
+   "ma50": 1459.4
+  },
+  {
+   "code": "MYOR",
+   "price": 1520.0,
+   "chg": -0.65,
    "score": 61,
-   "ret3m": 3.2,
-   "rsi": 51,
-   "trend": "datar",
-   "ma20": 7301.2,
-   "ma50": 6983.0
-  },
-  {
-   "code": "INTP",
-   "price": 6150.0,
-   "chg": -1.99,
-   "score": 60,
-   "ret3m": 18.3,
-   "rsi": 52,
-   "trend": "datar",
-   "ma20": 6227.5,
-   "ma50": 5835.5
+   "ret3m": 0.3,
+   "rsi": 55,
+   "trend": "naik",
+   "ma20": 1510.8,
+   "ma50": 1436.7
   },
   {
    "code": "PWON",
-   "price": 304.0,
+   "price": 306.0,
    "chg": -0.65,
+   "score": 60,
+   "ret3m": 13.3,
+   "rsi": 55,
+   "trend": "datar",
+   "ma20": 306.2,
+   "ma50": 285.9
+  },
+  {
+   "code": "BTPS",
+   "price": 1095.0,
+   "chg": 0.0,
    "score": 59,
-   "ret3m": 13.4,
-   "rsi": 53,
+   "ret3m": 5.8,
+   "rsi": 54,
    "trend": "datar",
-   "ma20": 307.7,
-   "ma50": 286.6
+   "ma20": 1100.8,
+   "ma50": 1034.3
   },
   {
-   "code": "ITMG",
-   "price": 24975.0,
-   "chg": -0.1,
-   "score": 55,
-   "ret3m": -6.5,
-   "rsi": 53,
+   "code": "TBIG",
+   "price": 1400.0,
+   "chg": -6.04,
+   "score": 57,
+   "ret3m": -2.1,
+   "rsi": 62,
    "trend": "datar",
-   "ma20": 24823.8,
-   "ma50": 24736.5
-  },
-  {
-   "code": "ASII",
-   "price": 5500.0,
-   "chg": -1.35,
-   "score": 53,
-   "ret3m": 14.1,
-   "rsi": 51,
-   "trend": "datar",
-   "ma20": 5596.2,
-   "ma50": 5174.9
-  },
-  {
-   "code": "UNTR",
-   "price": 24875.0,
-   "chg": -0.6,
-   "score": 51,
-   "ret3m": 0.2,
-   "rsi": 53,
-   "trend": "datar",
-   "ma20": 24462.5,
-   "ma50": 24338.5
+   "ma20": 1341.0,
+   "ma50": 1225.7
   }
  ],
  "watch": [
   {
    "code": "JSMR",
-   "price": 2840.0,
-   "chg": -0.35,
-   "score": 62,
-   "ret3m": -1.4,
-   "rsi": 64,
+   "price": 2850.0,
+   "chg": 0.0,
+   "score": 63,
+   "ret3m": 0.0,
+   "rsi": 65,
    "trend": "naik",
-   "ma20": 2647.5,
-   "ma50": 2636.6
+   "ma20": 2637.5,
+   "ma50": 2632.2
   },
   {
    "code": "GOTO",
    "price": 23.0,
-   "chg": 0.0,
+   "chg": -4.17,
    "score": 12,
    "ret3m": -54.0,
    "rsi": 26,
    "trend": "datar",
-   "ma20": 25.9,
-   "ma50": 25.7
+   "ma20": 26.1,
+   "ma50": 25.8
   },
   {
    "code": "BUKA",
    "price": 97.0,
-   "chg": 0.0,
-   "score": 16,
-   "ret3m": -6.7,
+   "chg": -1.02,
+   "score": 26,
+   "ret3m": -7.6,
    "rsi": 31,
    "trend": "datar",
-   "ma20": 109.8,
-   "ma50": 105.9
+   "ma20": 110.8,
+   "ma50": 106.0
   },
   {
    "code": "BELI",
-   "price": 169.0,
-   "chg": 3.05,
-   "score": 5,
-   "ret3m": -39.6,
-   "rsi": 30,
+   "price": 164.0,
+   "chg": 0.61,
+   "score": 3,
+   "ret3m": -42.7,
+   "rsi": 24,
    "trend": "turun",
-   "ma20": 184.0,
-   "ma50": 230.1
+   "ma20": 186.2,
+   "ma50": 232.3
   },
   {
    "code": "EMTK",
-   "price": 232.0,
-   "chg": 0.87,
+   "price": 230.0,
+   "chg": -4.96,
    "score": 2,
-   "ret3m": -50.4,
-   "rsi": 29,
+   "ret3m": -53.4,
+   "rsi": 28,
    "trend": "turun",
-   "ma20": 264.6,
-   "ma50": 301.0
+   "ma20": 267.7,
+   "ma50": 304.4
   },
   {
    "code": "DCII",
@@ -202,87 +202,86 @@
    "price": 402.0,
    "chg": 0.0,
    "score": 4,
-   "ret3m": -19.0,
+   "ret3m": -20.4,
    "rsi": 25,
    "trend": "turun",
-   "ma20": 422.7,
-   "ma50": 438.6
+   "ma20": 424.0,
+   "ma50": 440.6
   },
   {
    "code": "MLPT",
    "price": 282.0,
-   "chg": 0.0,
+   "chg": -2.76,
    "score": 2,
-   "ret3m": -76.9,
+   "ret3m": -75.5,
    "rsi": 21,
    "trend": "turun",
-   "ma20": 315.2,
-   "ma50": 470.8
+   "ma20": 319.9,
+   "ma50": 484.0
   },
   {
    "code": "DMMX",
-   "price": 117.0,
-   "chg": 2.63,
+   "price": 114.0,
+   "chg": -4.2,
    "score": 2,
-   "ret3m": -37.1,
-   "rsi": 41,
+   "ret3m": -38.7,
+   "rsi": 36,
    "trend": "turun",
-   "ma20": 120.0,
-   "ma50": 130.9
+   "ma20": 120.5,
+   "ma50": 132.0
   },
   {
    "code": "WIRG",
    "price": 35.0,
-   "chg": 0.0,
+   "chg": -2.78,
    "score": 4,
-   "ret3m": -52.1,
+   "ret3m": -53.9,
    "rsi": 30,
    "trend": "turun",
-   "ma20": 38.4,
-   "ma50": 42.0
+   "ma20": 38.7,
+   "ma50": 42.5
   },
   {
    "code": "ARTO",
    "price": 500.0,
-   "chg": 0.0,
-   "score": 6,
-   "ret3m": -44.8,
+   "chg": -3.85,
+   "score": 5,
+   "ret3m": -47.1,
    "rsi": 38,
    "trend": "turun",
-   "ma20": 537.0,
-   "ma50": 569.4
+   "ma20": 539.5,
+   "ma50": 575.3
   },
   {
    "code": "BBHI",
    "price": 515.0,
-   "chg": 0.0,
+   "chg": -3.74,
    "score": 2,
    "ret3m": -42.8,
    "rsi": 32,
    "trend": "turun",
-   "ma20": 587.0,
-   "ma50": 612.6
+   "ma20": 590.8,
+   "ma50": 618.3
   },
   {
    "code": "WIFI",
    "price": 710.0,
-   "chg": 0.0,
+   "chg": -5.96,
    "score": 2,
-   "ret3m": -63.2,
+   "ret3m": -63.4,
    "rsi": 35,
    "trend": "turun",
-   "ma20": 831.8,
-   "ma50": 938.5
+   "ma20": 834.2,
+   "ma50": 952.3
   }
  ],
- "ai": "<b>Update Pasar BEI - 16 Des 2026</b>\n\nIHSG ditutup turun cukup dalam ke level 5093 (-1.49%) dan posisinya masih berada di bawah MA50, mengonfirmasi tekanan tren yang masih berat.\n\n<b>Sinyal Beli:</b>\nNihil. Belum ada saham baru yang layak beli hari ini karena kondisi pasar yang kurang mendukung.\n\n<b>Posisi &amp; Sinyal Jual:</b>\nKita wajib disiplin eksekusi <b>CUT LOSS</b> untuk saham <b>BELI</b> di harga 169.0 (-15.5%) karena harganya sudah menyentuh batas stop di 186. Dengan keluarnya saham ini, portofolio saat ini kembali bersih tanpa posisi terbuka.\n\nPasar sedang berada dalam tren melemah dan rawan koreksi lanjutan, jadi prioritaskan menjaga modal dan jangan memaksakan diri masuk ke pasar.",
+ "ai": "Laporan Penutupan Pasar (15/12/2026)\n\nKondisi <b>IHSG</b> hari ini kembali melemah -0.97% ke level 5121 dan posisinya masih bertahan di bawah MA50.\n\nHari ini <b>tidak ada sinyal beli</b> yang terbentuk karena kondisi pasar belum mendukung dan tidak ada saham yang lolos kriteria screening. \n\nUntuk posisi berjalan, saham <b>BELI</b> terkena sinyal <b>CUT LOSS</b> setelah harga turun ke 164 (-18.0%) dan menyentuh level stop di 186 dari harga entry 200. Keputusan ini wajib dieksekusi demi menjaga modal dan membatasi risiko kerugian lebih dalam.\n\n<b>Peringatan:</b> Kondisi pasar saat ini sedang lemah di bawah MA50 dan rawan koreksi lanjutan, jadi tahan diri dan perbanyak porsi cash terlebih dahulu.",
  "charts": [
-  "AALI",
   "ACES",
   "ARTO",
-  "ASII",
   "BBHI",
   "BELI",
+  "BTPS",
   "BUKA",
   "DCII",
   "DMMX",
@@ -291,12 +290,13 @@
   "HMSP",
   "INDF",
   "INTP",
-  "ITMG",
   "JSMR",
   "MLPT",
   "MTDL",
+  "MYOR",
+  "PGAS",
   "PWON",
-  "UNTR",
+  "TBIG",
   "WIFI",
   "WIRG"
  ],
@@ -309,9 +309,9 @@
    "stop": 186,
    "high": 200.0,
    "target": 230,
-   "last": 169.0,
-   "days": 16,
-   "pct": -15.5,
+   "last": 164.0,
+   "days": 15,
+   "pct": -18.0,
    "status": "CUT LOSS"
   }
  ],

@@ -9,9 +9,9 @@
    "stop": 186,
    "high": 200.0,
    "target": 230,
-   "last": 169.0,
-   "days": 16,
-   "pct": -15.5,
+   "last": 164.0,
+   "days": 15,
+   "pct": -18.0,
    "status": "CUT LOSS"
   }
  ],
@@ -33,7 +33,7 @@
  "signals": [],
  "tg_offset": 257542318,
  "alerts": {
-  "BELI": "2026-12-16"
+  "BELI": "2026-12-17"
  },
- "last_data_date": "2026-12-16"
+ "last_data_date": "2026-12-15"
 }
